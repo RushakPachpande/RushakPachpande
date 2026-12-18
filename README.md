@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="mailto:rushakgp06@gmail.com" target="_blank">
+  <a href="mailto:rushakgp06@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/rushak-pachpande/" target="_blank">
+  <a href="https://www.linkedin.com/in/rushak-pachpande/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0891B2?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjUgMHoiLz48L3N2Zz4=" alt="LinkedIn" />
   </a>
-  <a href="https://rushakpachpande.github.io/Personal-Portfolio" target="_blank">
+  <a href="https://rushakpachpande.github.io/Personal-Portfolio" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -71,8 +71,8 @@ ASM’s induction platform for PGDM cohorts: QR geofenced attendance, timed quiz
 - Multi-college program scoping so cohort data stays isolated across institutions
 - Azure Static Web Apps for frontends; VPS API behind Nginx/PM2 with Dockerized Postgres and Redis
 
-<a href="https://disha.nextgeninnov8.com" target="_blank"><img src="https://img.shields.io/badge/Student-pgdminduction.nextgeninnov8.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA student portal" /></a>
-<a href="https://admin.disha.nextgeninnov8.com" target="_blank"><img src="https://img.shields.io/badge/Admin-admin.pgdminduction.nextgeninnov8.com-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA admin portal" /></a>
+<a href="https://disha.nextgeninnov8.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Student-disha.nextgeninnov8.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA student portal" /></a>
+<a href="https://admin.disha.nextgeninnov8.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Admin-admin.disha.nextgeninnov8.com-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA admin portal" /></a>
 
 ### LevelUP — School Assessment Platform
 
@@ -83,8 +83,8 @@ Zapienz LevelUP — timed multi-subject quizzes, AI-assisted grading, and harden
 - Question banks with nested types, CSV/XLSX import, and Excel reporting for admins
 - Objective auto-grade plus optional OpenRouter subjective review with human accountability
 
-<a href="https://levelup.fureinc.com"><img src="https://img.shields.io/badge/Student-levelup.fureinc.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="LevelUP student portal" /></a>
-<a href="https://admin.levelup.fureinc.com"><img src="https://img.shields.io/badge/Admin-admin.levelup.fureinc.com-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="LevelUP admin console" /></a>
+<a href="https://levelup.fureinc.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Student-levelup.fureinc.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="LevelUP student portal" /></a>
+<a href="https://admin.levelup.fureinc.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Admin-admin.levelup.fureinc.com-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="LevelUP admin console" /></a>
 
 ### Personal Portfolio Studio — CMS-Driven Portfolio Platform
 
@@ -95,7 +95,7 @@ A production portfolio that is itself a platform: Studio CMS for projects, logos
 - Featured flags and incomplete states controlled in admin — editorial, not hardcoded
 - Seed pipelines upload local assets into Storage so environments stay reproducible
 
-<a href="https://rushakpachpande.github.io/Personal-Portfolio/"><img src="https://img.shields.io/badge/Live-rushakpachpande.github.io-6D28D9?style=flat-square&logo=vercel&logoColor=white" alt="rushakpachpande.github.io" /></a>
+<a href="https://rushakpachpande.github.io/Personal-Portfolio/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Live-rushakpachpande.github.io-6D28D9?style=flat-square&logo=vercel&logoColor=white" alt="rushakpachpande.github.io" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0:2563eb,50:0891b2,100:6d28d9&section=header" width="100%" alt="" />
 
@@ -168,6 +168,7 @@ A production portfolio that is itself a platform: Studio CMS for projects, logos
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0:2563eb,50:0891b2,100:6d28d9&section=header" width="100%" alt="" />
 
 ## Contribution Snake
+
   <p align="center">
     <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
   </p>
@@ -179,7 +180,7 @@ A production portfolio that is itself a platform: Studio CMS for projects, logos
 Owning **DISHA and LevelUP in production**, sustaining BrainPulses through live events, and taking Navdrishti through final validation and rollout. Alongside that: deepening cloud and automation ownership so platforms stay operable after the first ship. Long game: complete systems end to end — from the first sketch to the one that quietly keeps working.
 
 <p align="center">
-  <a href="mailto:rushakgp06@gmail.com" target="_blank">
+  <a href="mailto:rushakgp06@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Let's%20build%20something-rushakgp06@gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email rushakgp06@gmail.com" />
   </a>
 </p>
