@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="mailto:rushakgp06@gmail.com">
+  <a href="mailto:rushakgp06@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/rushak-pachpande/">
+  <a href="https://www.linkedin.com/in/rushak-pachpande/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0891B2?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjUgMHoiLz48L3N2Zz4=" alt="LinkedIn" />
   </a>
-  <a href="https://rushakpachpande.github.io/Personal-Portfolio">
+  <a href="https://rushakpachpande.github.io/Personal-Portfolio" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -71,8 +71,8 @@ ASM’s induction platform for PGDM cohorts: QR geofenced attendance, timed quiz
 - Multi-college program scoping so cohort data stays isolated across institutions
 - Azure Static Web Apps for frontends; VPS API behind Nginx/PM2 with Dockerized Postgres and Redis
 
-<a href="https://pgdminduction.nextgeninnov8.com"><img src="https://img.shields.io/badge/Student-pgdminduction.nextgeninnov8.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA student portal" /></a>
-<a href="https://admin.pgdminduction.nextgeninnov8.com"><img src="https://img.shields.io/badge/Admin-admin.pgdminduction.nextgeninnov8.com-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA admin portal" /></a>
+<a href="https://disha.nextgeninnov8.com" target="_blank"><img src="https://img.shields.io/badge/Student-pgdminduction.nextgeninnov8.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA student portal" /></a>
+<a href="https://admin.disha.nextgeninnov8.com" target="_blank"><img src="https://img.shields.io/badge/Admin-admin.pgdminduction.nextgeninnov8.com-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="DISHA admin portal" /></a>
 
 ### LevelUP — School Assessment Platform
 
@@ -179,7 +179,7 @@ A production portfolio that is itself a platform: Studio CMS for projects, logos
 Owning **DISHA and LevelUP in production**, sustaining BrainPulses through live events, and taking Navdrishti through final validation and rollout. Alongside that: deepening cloud and automation ownership so platforms stay operable after the first ship. Long game: complete systems end to end — from the first sketch to the one that quietly keeps working.
 
 <p align="center">
-  <a href="mailto:rushakgp06@gmail.com">
+  <a href="mailto:rushakgp06@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Let's%20build%20something-rushakgp06@gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email rushakgp06@gmail.com" />
   </a>
 </p>
